@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+    135deg,
+    #eef2ff,
+    #f8f9ff,
+    #eef2ff);
+}
+
+.container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.icon{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:linear-gradient(
+    135deg,
+    #4f6df5,
+    #8f31ff);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+}
+
+.logo span{
+    color:#5d5cf6;
+}
+
+.card{
+    width:450px;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.08);
+}
+
+.card h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.tabs{
+    display:flex;
+    background:#eef2ff;
+    padding:4px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.tab{
+    flex:1;
+    text-align:center;
+    text-decoration:none;
+    color:black;
+    padding:12px;
+    border-radius:10px;
+}
+
+.tab.active{
+    background:white;
+    box-shadow:
+    0 2px 8px rgba(0,0,0,.08);
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+label{
+    margin-top:10px;
+    margin-bottom:6px;
+}
+
+input,
+select{
+    height:48px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    padding:0 15px;
+}
+
+.login-btn{
+    margin-top:20px;
+    height:50px;
+    border:none;
+    border-radius:12px;
+
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+
+    background:
+    linear-gradient(
+    90deg,
+    #4568dc,
+    #8a2be2);
+}
+
+.login-link{
+    margin-top:20px;
+    text-align:center;
+}
+
+.login-link a{
+    color:#6d5cff;
+    text-decoration:none;
+}
+
+@media(max-width:500px){
+
+    .card{
+        width:95%;
+    }
+
+}.google-btn{
+    width:100%;
+    height:50px;
+
+    border:none;
+    border-radius:12px;
+
+    background:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+
+    cursor:pointer;
+
+    box-shadow:0 3px 8px rgba(0,0,0,.08);
+
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.google-btn:hover{
+    transform:translateY(-2px);
+}
+
+.google-btn img{
+    width:20px;
+    height:20px;
+}
+
+.separator{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.separator span{
+    flex:1;
+    height:1px;
+    background:#ddd;
+}
+
+.separator p{
+    color:#777;
+    font-size:14px;
+}
